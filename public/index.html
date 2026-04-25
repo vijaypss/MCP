@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather Lookup</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="card">
+        <header class="header">
+          <div>
+            <h1>Weather</h1>
+            <p class="sub">Type a city name to fetch current conditions.</p>
+          </div>
+          <a class="pill" href="/api/health" target="_blank" rel="noreferrer">API health</a>
+        </header>
+
+        <form id="form" class="row" autocomplete="off">
+          <input id="city" name="city" class="input" placeholder="e.g. Pune, Mumbai, London" />
+          <button id="btn" class="btn" type="submit">Get weather</button>
+          <button id="sumBtn" class="btn" type="button">Summarize</button>
+        </form>
+
+        <div id="status" class="status" aria-live="polite"></div>
+        <pre id="out" class="out" aria-live="polite"></pre>
+      </section>
+      <footer class="foot">
+        Data source: Open‑Meteo (free, no API key).
+      </footer>
+    </main>
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
+
